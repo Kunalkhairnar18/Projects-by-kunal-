@@ -30,8 +30,8 @@ I believe in **learning by practice and consistency**.
 - `learning-notes` → Notes and explanations
 
 # 🎯 Goal
-- Become job-ready Data Analyst first
-- Transition into Data Scientist
+- Become job-ready junior data scientist first
+- Transition into senior Data Scientist
 - Build real-world projects and strong GitHub profile
 
 # 📈 Progress Mindset
